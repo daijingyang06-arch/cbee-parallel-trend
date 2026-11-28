@@ -1,0 +1,21 @@
+# ===== 原始数据与合并后的大文件（不入库，按需在本地生成）=====
+# 说明：这些文件合计约 56MB，且可从原始数据一键重建，故不纳入版本管理
+*.dta
+*.xlsx
+
+# ===== 内部工作目录 =====
+.workbuddy/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
